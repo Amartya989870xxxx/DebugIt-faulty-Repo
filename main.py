@@ -1,4 +1,4 @@
-# package main  # AUTO-FIX: syntax error
+package main
 
 import "fmt"
 
