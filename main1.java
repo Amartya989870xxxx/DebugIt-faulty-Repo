@@ -1,4 +1,4 @@
-public class main1 {
+public class main1 {}
 
     public static int multiply(int a, int b) {
         // BUG: wrong operation
